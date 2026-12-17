@@ -1,0 +1,458 @@
+{
+  "cpu-spread": {
+    "title": "4 核 8 GB · 分布在 4 个物理核心",
+    "sha256": "688aa8b5a5f63152b3aea02bf8d22c3f1dbb8ca78760f214d1c9a08f90adf033",
+    "init_s": 5.697,
+    "lengths": {
+      "median": 57.0,
+      "max": 348
+    },
+    "runs": [
+      {
+        "clients": 1,
+        "requests": 384,
+        "errors": 0,
+        "elapsed_s": 27.730615,
+        "rps": 13.85,
+        "median_ms": 47.3,
+        "p95_ms": 175.8,
+        "p99_ms": 203.43,
+        "working_set_mib": 981,
+        "peak_working_set_mib": 1290,
+        "peak_commit_mib": 2232,
+        "grade_mismatches": 0
+      },
+      {
+        "clients": 2,
+        "requests": 384,
+        "errors": 0,
+        "elapsed_s": 28.168223,
+        "rps": 13.63,
+        "median_ms": 130.92,
+        "p95_ms": 278.25,
+        "p99_ms": 333.38,
+        "working_set_mib": 981,
+        "peak_working_set_mib": 1290,
+        "peak_commit_mib": 2232,
+        "grade_mismatches": 0
+      },
+      {
+        "clients": 4,
+        "requests": 384,
+        "errors": 0,
+        "elapsed_s": 27.248009,
+        "rps": 14.09,
+        "median_ms": 276.77,
+        "p95_ms": 470.94,
+        "p99_ms": 603.16,
+        "working_set_mib": 981,
+        "peak_working_set_mib": 1290,
+        "peak_commit_mib": 2232,
+        "grade_mismatches": 0
+      },
+      {
+        "clients": 8,
+        "requests": 384,
+        "errors": 0,
+        "elapsed_s": 27.481992,
+        "rps": 13.97,
+        "median_ms": 555.5,
+        "p95_ms": 834.27,
+        "p99_ms": 1023.06,
+        "working_set_mib": 983,
+        "peak_working_set_mib": 1290,
+        "peak_commit_mib": 2232,
+        "grade_mismatches": 0
+      },
+      {
+        "clients": 16,
+        "requests": 384,
+        "errors": 0,
+        "elapsed_s": 29.384832,
+        "rps": 13.07,
+        "median_ms": 1197.99,
+        "p95_ms": 1634.4,
+        "p99_ms": 1902.36,
+        "working_set_mib": 983,
+        "peak_working_set_mib": 1290,
+        "peak_commit_mib": 2232,
+        "grade_mismatches": 0
+      }
+    ]
+  },
+  "cpu-compact": {
+    "title": "4 核 8 GB · 共享 2 个物理核心",
+    "sha256": "73d6d3cd849d8248a9fafca5914cf82c770dbde3d9d75884e287786cb8c1d584",
+    "init_s": 5.623,
+    "lengths": {
+      "median": 57.0,
+      "max": 348
+    },
+    "runs": [
+      {
+        "clients": 1,
+        "requests": 384,
+        "errors": 0,
+        "elapsed_s": 44.618741,
+        "rps": 8.61,
+        "median_ms": 72.5,
+        "p95_ms": 292.29,
+        "p99_ms": 348.98,
+        "working_set_mib": 978,
+        "peak_working_set_mib": 1291,
+        "peak_commit_mib": 2233,
+        "grade_mismatches": 0
+      },
+      {
+        "clients": 2,
+        "requests": 384,
+        "errors": 0,
+        "elapsed_s": 44.5404,
+        "rps": 8.62,
+        "median_ms": 205.03,
+        "p95_ms": 423.28,
+        "p99_ms": 578.81,
+        "working_set_mib": 980,
+        "peak_working_set_mib": 1291,
+        "peak_commit_mib": 2233,
+        "grade_mismatches": 0
+      },
+      {
+        "clients": 4,
+        "requests": 384,
+        "errors": 0,
+        "elapsed_s": 44.644994,
+        "rps": 8.6,
+        "median_ms": 454.23,
+        "p95_ms": 790.62,
+        "p99_ms": 964.99,
+        "working_set_mib": 981,
+        "peak_working_set_mib": 1291,
+        "peak_commit_mib": 2233,
+        "grade_mismatches": 0
+      },
+      {
+        "clients": 8,
+        "requests": 384,
+        "errors": 0,
+        "elapsed_s": 44.668144,
+        "rps": 8.6,
+        "median_ms": 887.42,
+        "p95_ms": 1410.34,
+        "p99_ms": 1735.11,
+        "working_set_mib": 983,
+        "peak_working_set_mib": 1291,
+        "peak_commit_mib": 2233,
+        "grade_mismatches": 0
+      }
+    ]
+  },
+  "gpu": {
+    "title": "RTX 5060 Ti · 8 GB",
+    "sha256": "f76ab56924af3e889855031ebde51e6806dee3c92548e694b93bfb22d4a974b4",
+    "init_s": 6.846,
+    "lengths": {
+      "median": 57.0,
+      "max": 348
+    },
+    "runs": [
+      {
+        "clients": 1,
+        "requests": 1536,
+        "errors": 0,
+        "elapsed_s": 17.114237,
+        "rps": 89.75,
+        "median_ms": 11.08,
+        "p95_ms": 11.73,
+        "p99_ms": 12.45,
+        "working_set_mib": 1659,
+        "peak_working_set_mib": 1661,
+        "peak_commit_mib": 2959,
+        "gpu_max_reserved_mib": 610,
+        "gpu_max_allocated_mib": 595,
+        "grade_mismatches": 0
+      },
+      {
+        "clients": 2,
+        "requests": 1536,
+        "errors": 0,
+        "elapsed_s": 16.766759,
+        "rps": 91.61,
+        "median_ms": 21.73,
+        "p95_ms": 23.72,
+        "p99_ms": 25.95,
+        "working_set_mib": 1661,
+        "peak_working_set_mib": 1661,
+        "peak_commit_mib": 2959,
+        "gpu_max_reserved_mib": 630,
+        "gpu_max_allocated_mib": 601,
+        "grade_mismatches": 0
+      },
+      {
+        "clients": 4,
+        "requests": 1536,
+        "errors": 0,
+        "elapsed_s": 8.801588,
+        "rps": 174.51,
+        "median_ms": 22.82,
+        "p95_ms": 24.19,
+        "p99_ms": 26.04,
+        "working_set_mib": 1662,
+        "peak_working_set_mib": 1662,
+        "peak_commit_mib": 2960,
+        "gpu_max_reserved_mib": 630,
+        "gpu_max_allocated_mib": 615,
+        "grade_mismatches": 0
+      },
+      {
+        "clients": 8,
+        "requests": 1536,
+        "errors": 0,
+        "elapsed_s": 4.880799,
+        "rps": 314.7,
+        "median_ms": 25.09,
+        "p95_ms": 27.69,
+        "p99_ms": 29.05,
+        "working_set_mib": 1665,
+        "peak_working_set_mib": 1665,
+        "peak_commit_mib": 2995,
+        "gpu_max_reserved_mib": 662,
+        "gpu_max_allocated_mib": 627,
+        "grade_mismatches": 0
+      },
+      {
+        "clients": 16,
+        "requests": 1536,
+        "errors": 0,
+        "elapsed_s": 4.228382,
+        "rps": 363.26,
+        "median_ms": 43.88,
+        "p95_ms": 49.61,
+        "p99_ms": 50.98,
+        "working_set_mib": 1669,
+        "peak_working_set_mib": 1670,
+        "peak_commit_mib": 3273,
+        "gpu_max_reserved_mib": 934,
+        "gpu_max_allocated_mib": 705,
+        "grade_mismatches": 0
+      },
+      {
+        "clients": 32,
+        "requests": 1536,
+        "errors": 0,
+        "elapsed_s": 3.388981,
+        "rps": 453.23,
+        "median_ms": 71.21,
+        "p95_ms": 78.1,
+        "p99_ms": 82.83,
+        "working_set_mib": 1654,
+        "peak_working_set_mib": 1677,
+        "peak_commit_mib": 3434,
+        "gpu_max_reserved_mib": 1114,
+        "gpu_max_allocated_mib": 811,
+        "grade_mismatches": 0
+      },
+      {
+        "clients": 64,
+        "requests": 1536,
+        "errors": 0,
+        "elapsed_s": 3.696149,
+        "rps": 415.57,
+        "median_ms": 153.12,
+        "p95_ms": 169.38,
+        "p99_ms": 171.2,
+        "working_set_mib": 1649,
+        "peak_working_set_mib": 1677,
+        "peak_commit_mib": 3712,
+        "gpu_max_reserved_mib": 1374,
+        "gpu_max_allocated_mib": 839,
+        "grade_mismatches": 0
+      },
+      {
+        "clients": 128,
+        "requests": 1536,
+        "errors": 0,
+        "elapsed_s": 3.733472,
+        "rps": 411.41,
+        "median_ms": 307.0,
+        "p95_ms": 331.9,
+        "p99_ms": 337.54,
+        "working_set_mib": 1655,
+        "peak_working_set_mib": 1703,
+        "peak_commit_mib": 3746,
+        "gpu_max_reserved_mib": 1374,
+        "gpu_max_allocated_mib": 839,
+        "grade_mismatches": 0
+      }
+    ]
+  },
+  "gpu-sustained": {
+    "title": "RTX 5060 Ti · 持续压测",
+    "sha256": "02f98785dd2c349a39e125028eaf2c0c33342403e3a6f559b187070fc7a76b5c",
+    "init_s": 6.869,
+    "lengths": {
+      "median": 57.0,
+      "max": 348
+    },
+    "runs": [
+      {
+        "clients": 32,
+        "requests": 30720,
+        "errors": 0,
+        "elapsed_s": 71.625376,
+        "rps": 428.9,
+        "median_ms": 74.43,
+        "p95_ms": 83.6,
+        "p99_ms": 86.55,
+        "working_set_mib": 1639,
+        "peak_working_set_mib": 1661,
+        "peak_commit_mib": 3261,
+        "gpu_max_reserved_mib": 910,
+        "gpu_max_allocated_mib": 812,
+        "grade_mismatches": 0
+      }
+    ]
+  },
+  "cpu-short": {
+    "title": "4 个独立物理核心 · 合成对话",
+    "sha256": "c8e490361ad6a79821c3577e86463ee15f49d8cbfafe352cd2943b74bf2baca1",
+    "init_s": 5.608,
+    "lengths": {
+      "median": 24.5,
+      "max": 104
+    },
+    "runs": [
+      {
+        "clients": 1,
+        "requests": 288,
+        "errors": 0,
+        "elapsed_s": 10.533275,
+        "rps": 27.34,
+        "median_ms": 31.9,
+        "p95_ms": 55.76,
+        "p99_ms": 68.49,
+        "working_set_mib": 963,
+        "peak_working_set_mib": 1291,
+        "peak_commit_mib": 2232,
+        "grade_mismatches": 3
+      },
+      {
+        "clients": 2,
+        "requests": 288,
+        "errors": 0,
+        "elapsed_s": 10.270194,
+        "rps": 28.04,
+        "median_ms": 70.04,
+        "p95_ms": 101.78,
+        "p99_ms": 115.94,
+        "working_set_mib": 964,
+        "peak_working_set_mib": 1291,
+        "peak_commit_mib": 2232,
+        "grade_mismatches": 3
+      },
+      {
+        "clients": 4,
+        "requests": 288,
+        "errors": 0,
+        "elapsed_s": 10.364979,
+        "rps": 27.79,
+        "median_ms": 140.76,
+        "p95_ms": 191.36,
+        "p99_ms": 212.43,
+        "working_set_mib": 965,
+        "peak_working_set_mib": 1291,
+        "peak_commit_mib": 2232,
+        "grade_mismatches": 3
+      },
+      {
+        "clients": 8,
+        "requests": 288,
+        "errors": 0,
+        "elapsed_s": 10.419332,
+        "rps": 27.64,
+        "median_ms": 282.98,
+        "p95_ms": 349.9,
+        "p99_ms": 377.63,
+        "working_set_mib": 967,
+        "peak_working_set_mib": 1291,
+        "peak_commit_mib": 2232,
+        "grade_mismatches": 3
+      }
+    ]
+  },
+  "gpu-short": {
+    "title": "RTX 5060 Ti · 合成对话",
+    "sha256": "885eab6ad1bb226f45c360ea7b0964e3a8701c7b00748e65ad8fab41b638f46f",
+    "init_s": 6.825,
+    "lengths": {
+      "median": 24.5,
+      "max": 104
+    },
+    "runs": [
+      {
+        "clients": 1,
+        "requests": 1536,
+        "errors": 0,
+        "elapsed_s": 16.974133,
+        "rps": 90.49,
+        "median_ms": 11.04,
+        "p95_ms": 11.56,
+        "p99_ms": 12.35,
+        "working_set_mib": 1659,
+        "peak_working_set_mib": 1662,
+        "peak_commit_mib": 2960,
+        "gpu_max_reserved_mib": 608,
+        "gpu_max_allocated_mib": 590,
+        "grade_mismatches": 16
+      },
+      {
+        "clients": 8,
+        "requests": 1536,
+        "errors": 0,
+        "elapsed_s": 4.637157,
+        "rps": 331.24,
+        "median_ms": 23.99,
+        "p95_ms": 25.52,
+        "p99_ms": 26.2,
+        "working_set_mib": 1665,
+        "peak_working_set_mib": 1665,
+        "peak_commit_mib": 2960,
+        "gpu_max_reserved_mib": 610,
+        "gpu_max_allocated_mib": 600,
+        "grade_mismatches": 2
+      },
+      {
+        "clients": 32,
+        "requests": 1536,
+        "errors": 0,
+        "elapsed_s": 1.75786,
+        "rps": 873.79,
+        "median_ms": 36.53,
+        "p95_ms": 40.97,
+        "p99_ms": 42.06,
+        "working_set_mib": 1676,
+        "peak_working_set_mib": 1677,
+        "peak_commit_mib": 3082,
+        "gpu_max_reserved_mib": 734,
+        "gpu_max_allocated_mib": 658,
+        "grade_mismatches": 16
+      },
+      {
+        "clients": 64,
+        "requests": 1536,
+        "errors": 0,
+        "elapsed_s": 1.297901,
+        "rps": 1183.45,
+        "median_ms": 53.36,
+        "p95_ms": 58.65,
+        "p99_ms": 68.35,
+        "working_set_mib": 1670,
+        "peak_working_set_mib": 1693,
+        "peak_commit_mib": 3100,
+        "gpu_max_reserved_mib": 734,
+        "gpu_max_allocated_mib": 661,
+        "grade_mismatches": 16
+      }
+    ]
+  }
+}

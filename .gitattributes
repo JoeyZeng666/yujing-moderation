@@ -1,0 +1,15 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.png binary
+*.safetensors binary
+*.sqlite3 binary
+*.xlsx binary
+data/triage-pilot.csv -text
+data/splits/*.csv -text
+upstream/*_LICENSE -text -whitespace
+
+# Byte-sensitive licenses, model references and recorded outputs.
+models/** -text -whitespace
+upstream/kev/** -text -whitespace
+upstream/LICENSE -text -whitespace
+results/** -text -whitespace

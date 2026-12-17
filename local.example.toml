@@ -1,0 +1,10 @@
+# 只把需要的区块复制到 local.toml。路径可用 /，相对路径以项目根目录为准。
+# 文件只写路径和选项。密钥和聊天正文留在仓库之外。
+[excel]
+path = "data/社交审核数据集.xlsx"
+
+[tencent]
+credentials_file = "../secrets/tencent.csv"
+region = "ap-guangzhou"
+# 留空时沿用腾讯云默认策略。
+biz_type = ""

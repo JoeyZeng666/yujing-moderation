@@ -1,0 +1,23 @@
+{
+  "name": "yujing-web-tools",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "format": "prettier --write static tests/*.cjs scripts/*.mjs",
+    "check": "prettier --check static tests/*.cjs scripts/*.mjs",
+    "bundle": "node scripts/bundle.mjs",
+    "test:report": "node tests/report.cjs",
+    "test:cloud-ui": "node tests/cloud-ui.cjs",
+    "test:live": "node tests/scenes.cjs",
+    "lint": "eslint static/js scripts tests",
+    "charts": "node scripts/export-charts.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "eslint": "9.39.1",
+    "globals": "16.5.0",
+    "playwright": "1.62.1",
+    "prettier": "3.6.2"
+  },
+  "packageManager": "pnpm@11.25.0"
+}

@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>语境 · 社交对话风险判断</title>
+    <link rel="icon" href="/brand.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/app.css" />
+    <meta name="yujing-mode" content="__YUJING_MODE__" />
+    <script type="module" src="/js/main.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="logo" href="#live"><img src="/brand.svg" alt="" />语境</a>
+        <nav aria-label="导航">
+          <a href="#live" id="nav-live">对话检测</a>
+          <a href="#compare" id="nav-compare">评测对比</a>
+          <a href="#grades" id="nav-grades">分级对比</a>
+          <a href="#train" id="nav-train">训练集</a>
+          <a href="#validation" id="nav-validation">验证集</a>
+          <a href="#test" id="nav-test">测试集</a>
+          <a href="#slang" id="nav-slang">黑话与变体</a>
+          <a href="#chart" id="nav-chart">历史评测</a>
+          <a href="#cpu" id="nav-cpu">部署说明</a>
+        </nav>
+        <div class="health" id="state" role="status"><i></i>正在加载</div>
+      </div>
+    </header>
+    <main class="wrap">
+      <aside id="report-note" hidden>
+        当前为评测快照。运行 <code>python -m yujing demo</code> 可输入新的对话。
+      </aside>
+      <article id="live" hidden>
+        <div class="heading">
+          <div>
+            <h1>对话风险判断</h1>
+            <p id="live-note">
+              输入聊天，比较原始 Kev 与本机模型。选择云端对比时，腾讯云会审核同一段文本。
+            </p>
+          </div>
+          <div class="tools">
+            <button type="button" id="show-rules" class="subtle">
+              <span data-icon="book"></span>分级说明
+            </button>
+          </div>
+        </div>
+        <div class="workspace">
+          <section class="card input">
+            <div class="row">
+              <h2>聊天内容</h2>
+              <button id="clear" class="text"><span data-icon="trash"></span>清空</button>
+            </div>
+            <div class="editor">
+              <textarea
+                id="text"
+                spellcheck="false"
+                maxlength="390"
+                placeholder="输入一句话，或按下面的格式粘贴多轮对话&#10;A：周末去看展吗？&#10;B：好啊，在哪集合？"
+                aria-label="聊天内容"
+              ></textarea>
+              <div class="row editorFoot">
+                <span id="turnHint">多轮聊天请用「昵称：内容」分行</span><span id="count"></span>
+              </div>
+            </div>
+            <div class="examples">
+              <div class="row">
+                <strong>试试同一句话</strong><span>切换上文，看结果如何变化</span>
+              </div>
+              <div id="choices"></div>
+              <div class="context-switch" id="variants"></div>
+            </div>
+            <div class="alert" id="error" role="alert" hidden></div>
+            <div class="row submit">
+              <button id="run" class="primary" disabled>仅本机判断</button>
+              <button id="run-cloud" class="subtle" disabled>发送到腾讯云对比</button>
+            </div>
+            <p id="cloud-hint" class="small"></p>
+          </section>
+          <section class="card output" aria-live="polite">
+            <div class="verdict" id="verdict"></div>
+            <div class="analysis" id="analysis"></div>
+            <div id="cloud-result" class="cloud-result" aria-live="polite"></div>
+          </section>
+        </div>
+        <div class="notes">
+          <span data-icon="lock"></span>本机服务不保存输入，不执行拦截或处罚。Ctrl + Enter
+          仅在本机判断。
+        </div>
+      </article>
+      <article id="compare" hidden>
+        <div class="heading">
+          <div>
+            <h1>本机模型与腾讯云</h1>
+            <p id="bench-sub">同一批脱敏文本，逐条核对原始标注。浏览结果不消耗云端额度。</p>
+          </div>
+          <div class="exports">
+            <a href="#grades" class="subtle">P0 / P1 分开看</a>
+            <a class="subtle" id="bench-csv" href="/competition.csv" download="腾讯云对比.csv"
+              ><span data-icon="down"></span>汇总 CSV</a
+            >
+          </div>
+        </div>
+        <div id="benchmark"></div>
+      </article>
+      <article id="grades" hidden>
+        <div class="heading">
+          <div>
+            <h1>P0、P1 和其余消息</h1>
+            <p>比较腾讯云和本机在同一批消息上判了多少条、判对多少条、错在哪一级。</p>
+          </div>
+          <div class="exports">
+            <button type="button" class="subtle" id="grade-blind" hidden>我来盲评</button>
+            <a href="/grades.csv" id="grade-download" class="subtle" download="分级对比.csv"
+              ><span data-icon="down"></span>分级 CSV</a
+            >
+          </div>
+        </div>
+        <div id="grade-board"><div class="card empty">正在读取分级结果…</div></div>
+      </article>
+      <article id="chart" hidden>
+        <div class="history-notice">
+          以下为旧版 Kev 的历史结果。<a href="#compare" class="link">查看本轮与腾讯云的对比 →</a>
+        </div>
+        <div class="heading">
+          <div>
+            <h1 id="report-title">训练前后对比</h1>
+            <p id="chart-sub">同一套问题、同一批对话、同一判定规则。</p>
+          </div>
+          <div class="exports">
+            <a href="/chart.png" download="语境-训练前后对比.png" class="subtle" id="png"
+              ><span data-icon="down"></span>图表 PNG</a
+            ><a href="/scores.csv" download="盲测对比.csv" class="subtle" id="csv">明细 CSV</a>
+          </div>
+        </div>
+        <div class="filters" id="sets"></div>
+        <div id="graphs"></div>
+      </article>
+      <article id="cases" hidden>
+        <div class="heading">
+          <div>
+            <h1>历史评测回放</h1>
+            <a href="#test" class="link">返回测试集</a>
+            <p>独立盲测 180 条，对照预期标注与两次实测，检查误报、漏报和等级偏差。</p>
+          </div>
+        </div>
+        <div id="caseFilters" class="filters">
+          <select aria-label="结果类型" id="slice">
+            <option value="all">全部结果</option>
+            <option value="fixed">训练后改对</option>
+            <option value="regressed">训练后改错</option>
+            <option value="fp">训练后误报</option>
+            <option value="fn">训练后漏报</option>
+            <option value="wrong">训练后等级不符</option>
+          </select>
+          <select aria-label="话题" id="topic">
+            <option value="">所有话题</option>
+            <option>涉政</option>
+            <option>色情</option>
+            <option>骚扰</option>
+            <option>诈骗</option>
+          </select>
+          <select aria-label="预期等级" id="severity">
+            <option value="">所有等级</option>
+            <option value="P0">P0 紧急</option>
+            <option value="P1">P1 明确</option>
+            <option value="P2">P2 轻度或疑似</option>
+            <option value="NONE">未见风险</option>
+            <option value="UNKNOWN">信息不足</option>
+          </select>
+          <span id="nCases"></span>
+        </div>
+        <div id="replay"></div>
+      </article>
+      <article id="sample" hidden>
+        <div class="heading">
+          <div>
+            <h1>抽查测试集</h1>
+            <p id="draw-source"></p>
+          </div>
+          <div class="tools">
+            <a class="subtle" href="#test">返回测试集</a
+            ><button id="save-notes" class="subtle" disabled>复制意见</button>
+          </div>
+        </div>
+        <div class="filters">
+          <select id="draw-pool" aria-label="抽样范围">
+            <option value="all">新测试集 · 全部</option>
+            <option value="conversation">只看微博对话</option>
+            <option value="short">只看单句</option>
+            <option value="abuse">骚扰与欺凌</option>
+            <option value="fraud">诈骗短信</option>
+            <option value="adult">招揽与普通网页</option>
+            <option value="politics">公共议题</option>
+            <option value="slang">黑话与变体 · 待复核</option>
+            <option value="ambiguous">标注分歧与日常短信</option>
+          </select>
+          <button class="subtle" id="draw-prev" disabled>上一组</button>
+          <button class="selected" id="draw-next" disabled>再抽 10 条</button>
+          <button class="subtle" id="reveal">全部揭晓</button>
+          <span id="draw-count" class="small" role="status"></span>
+        </div>
+        <p class="small sample-hint">
+          默认隐藏标签。临时意见可复制到 Excel，刷新后清空。永久备注请填在相应工作表的 J 列。
+        </p>
+        <div class="sample-grid" id="sample-grid"></div>
+      </article>
+      <article id="data" hidden>
+        <div class="heading">
+          <div>
+            <h1 id="dataset-title">数据集浏览</h1>
+            <p id="dataset-caption">按用途查看原文、标注和实测结果，核对同组对照。</p>
+          </div>
+          <div class="tools">
+            <a href="#sample" class="primary" id="nav-sample">抽 10 条</a
+            ><a href="#cases" id="nav-cases" class="subtle">样本回放</a
+            ><button id="sources" class="subtle">查看来源</button
+            ><button id="auditInfo" class="subtle">拆分与查重</button>
+          </div>
+        </div>
+        <div id="excel-bar" hidden>
+          <span id="excel-info" role="status"></span>
+          <button class="subtle" id="excel-sync">
+            <span data-icon="refresh"></span>同步 Excel
+          </button>
+        </div>
+        <div id="catalog"><div class="card empty">正在载入数据清单…</div></div>
+      </article>
+    </main>
+    <dialog id="dialog">
+      <div class="row">
+        <h2 id="dialog-title"></h2>
+        <button type="button" id="close" aria-label="关闭">×</button>
+      </div>
+      <div id="dialog-body"></div>
+    </dialog>
+  </body>
+</html>

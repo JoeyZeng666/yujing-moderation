@@ -1,0 +1,2 @@
+# Optional for the public report. Needed to sync a private workbook.
+openpyxl==3.1.5

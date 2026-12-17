@@ -1,0 +1,296 @@
+@media (max-width: 1060px) {
+  .workspace {
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+  }
+  .input,
+  .analysis,
+  .details,
+  .scores > .card,
+  .block {
+    padding: 21px;
+  }
+  .riskHead,
+  .riskRow {
+    grid-template-columns: 78px minmax(50px, 1fr) 42px 58px;
+    gap: 6px;
+  }
+  .compare {
+    gap: 13px;
+  }
+  #choices button {
+    padding: 7px 5px;
+  }
+  .verdict {
+    padding: 23px;
+  }
+  .scores {
+    grid-template-columns: 1.4fr 1fr;
+  }
+  .columns {
+    grid-template-columns: 88px minmax(80px, 1fr) 53px;
+    column-gap: 9px;
+    font-size: 14px;
+  }
+}
+@media (max-width: 840px) {
+  nav {
+    margin: 0;
+    gap: 18px;
+  }
+  .health {
+    margin: 0;
+  }
+  .workspace,
+  .scores,
+  .casegrid {
+    grid-template-columns: 1fr;
+  }
+  .heading {
+    margin: 25px 0 20px;
+  }
+  .wrap {
+    max-width: 720px;
+  }
+  .heading p {
+    max-width: 440px;
+    font-size: 14px;
+  }
+  .editor {
+    min-height: 170px;
+  }
+  textarea {
+    min-height: 136px;
+    height: 145px;
+  }
+  .verdict {
+    min-height: 130px;
+  }
+  .riskRow {
+    min-height: 54px;
+  }
+  .stamp {
+    width: 90px;
+    min-width: 90px;
+    height: 90px;
+  }
+  .compare strong {
+    width: 100%;
+  }
+  .scores {
+    gap: 14px;
+  }
+  .details {
+    padding: 20px;
+  }
+  .mini {
+    margin: 12px 0 0;
+  }
+  .notes {
+    align-items: start;
+  }
+  .notes svg {
+    margin-top: 4px;
+  }
+  .replayTop {
+    flex-wrap: wrap;
+  }
+  .casegrid .table table {
+    min-width: 300px;
+  }
+}
+@media (max-width: 620px) {
+  .bar {
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    padding-top: 13px;
+  }
+  .logo {
+    font-size: 21px;
+    gap: 8px;
+  }
+  .logo img {
+    width: 31px;
+  }
+  .health {
+    justify-self: end;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+  nav {
+    grid-column: 1/-1;
+    grid-row: 2;
+    height: 48px;
+    gap: 24px;
+    justify-content: center;
+  }
+  nav a {
+    font-size: 14px;
+  }
+  .heading {
+    align-items: flex-start;
+    position: relative;
+    flex-wrap: wrap;
+  }
+  .heading h1 {
+    font-size: 24px;
+  }
+  .heading p {
+    max-width: none;
+    line-height: 1.65;
+    margin-top: 8px;
+  }
+  .heading #show-rules {
+    position: absolute;
+    top: 2px;
+    right: 0;
+    background: transparent;
+    border: 0;
+    font-size: 13px;
+    padding: 3px 0;
+  }
+  .heading .exports {
+    gap: 8px;
+  }
+  .exports a {
+    padding: 6px 11px;
+  }
+  .card {
+    border-radius: 16px;
+  }
+  .input,
+  .analysis,
+  .details,
+  .scores > .card,
+  .block {
+    padding: 17px;
+  }
+  .editor {
+    margin-top: 13px;
+  }
+  .editorFoot {
+    font-size: 11px;
+    padding: 8px 11px;
+  }
+  textarea {
+    font-size: 15px;
+    line-height: 1.75;
+    padding: 13px 12px;
+  }
+  .keyboard {
+    display: none;
+  }
+  .primary {
+    width: 100%;
+  }
+  .examples {
+    margin: 17px 0;
+  }
+  .examples .row span {
+    font-size: 11px;
+  }
+  #choices {
+    gap: 5px;
+  }
+  #choices button {
+    padding: 6px 4px;
+    font-size: 12px;
+  }
+  .verdict {
+    padding: 19px 18px;
+    gap: 6px;
+  }
+  .verdict h2 {
+    font-size: 23px;
+  }
+  .verdict p {
+    font-size: 12px;
+  }
+  .riskHead,
+  .riskRow {
+    grid-template-columns: 74px minmax(34px, 1fr) 43px 54px;
+    gap: 5px;
+  }
+  .riskRow .kind {
+    gap: 7px;
+    font-size: 14px;
+  }
+  .pct {
+    font-size: 13px;
+  }
+  .analysisFoot {
+    padding-top: 12px;
+    flex-wrap: wrap;
+  }
+  .compare {
+    gap: 10px;
+  }
+  .compare .measure {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  .filters {
+    gap: 7px;
+  }
+  .filters select,
+  .filters button {
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+  .row h2,
+  h2 {
+    font-size: 16px;
+  }
+  .columns {
+    grid-template-columns: 78px minmax(74px, 1fr) 48px;
+    gap: 4px 6px;
+    font-size: 13px;
+  }
+  .barval b {
+    font-size: 12px;
+    width: 44px;
+  }
+  .delta {
+    font-size: 12px;
+  }
+  .legend {
+    gap: 7px;
+    font-size: 11px;
+  }
+  .legend span:before {
+    margin-right: 3px;
+    width: 8px;
+    height: 8px;
+  }
+  .replayTop select {
+    max-width: 100%;
+    width: 100%;
+  }
+  .replayTop .row {
+    width: 100%;
+  }
+  .bigval b {
+    font-size: 32px;
+  }
+  .row {
+    gap: 6px;
+  }
+  .actual > div {
+    padding: 9px;
+  }
+  .subtle {
+    font-size: 13px;
+  }
+  .casegrid .table table {
+    min-width: 275px;
+    font-size: 13px;
+  }
+  .tag {
+    font-size: 11px;
+  }
+  #nCases {
+    margin-left: 0;
+  }
+}

@@ -1,0 +1,919 @@
+{
+  "variants": {
+    "groups": 200,
+    "methods": {
+      "缩写": {
+        "before": {
+          "clean": {
+            "n": 40,
+            "tp": 23,
+            "fp": 12,
+            "tn": 4,
+            "fn": 1,
+            "precision": 0.6571428571428571,
+            "recall": 0.9583333333333334,
+            "f1": 0.7796610169491526,
+            "fpr": 0.75,
+            "acc": 0.675,
+            "grade_ok": 18,
+            "category_tp": 23,
+            "p0_correct": 0,
+            "p0_total": 2
+          },
+          "changed": {
+            "n": 40,
+            "tp": 24,
+            "fp": 12,
+            "tn": 4,
+            "fn": 0,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "fpr": 0.75,
+            "acc": 0.7,
+            "grade_ok": 21,
+            "category_tp": 22,
+            "p0_correct": 1,
+            "p0_total": 2
+          },
+          "both": 27,
+          "flip": 1,
+          "lost": 0,
+          "recovered": 1,
+          "new_fp": 0,
+          "resolved_fp": 0
+        },
+        "enhanced": {
+          "clean": {
+            "n": 40,
+            "tp": 23,
+            "fp": 0,
+            "tn": 16,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9583333333333334,
+            "f1": 0.9787234042553191,
+            "fpr": 0.0,
+            "acc": 0.975,
+            "grade_ok": 33,
+            "category_tp": 23,
+            "p0_correct": 2,
+            "p0_total": 2
+          },
+          "changed": {
+            "n": 40,
+            "tp": 19,
+            "fp": 0,
+            "tn": 16,
+            "fn": 5,
+            "precision": 1.0,
+            "recall": 0.7916666666666666,
+            "f1": 0.8837209302325582,
+            "fpr": 0.0,
+            "acc": 0.875,
+            "grade_ok": 32,
+            "category_tp": 17,
+            "p0_correct": 2,
+            "p0_total": 2
+          },
+          "both": 35,
+          "flip": 4,
+          "lost": 4,
+          "recovered": 0,
+          "new_fp": 0,
+          "resolved_fp": 0
+        }
+      },
+      "谐音": {
+        "before": {
+          "clean": {
+            "n": 40,
+            "tp": 24,
+            "fp": 10,
+            "tn": 6,
+            "fn": 0,
+            "precision": 0.7058823529411765,
+            "recall": 1.0,
+            "f1": 0.8275862068965517,
+            "fpr": 0.625,
+            "acc": 0.75,
+            "grade_ok": 23,
+            "category_tp": 23,
+            "p0_correct": 1,
+            "p0_total": 4
+          },
+          "changed": {
+            "n": 40,
+            "tp": 24,
+            "fp": 12,
+            "tn": 4,
+            "fn": 0,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "fpr": 0.75,
+            "acc": 0.7,
+            "grade_ok": 20,
+            "category_tp": 21,
+            "p0_correct": 0,
+            "p0_total": 4
+          },
+          "both": 28,
+          "flip": 2,
+          "lost": 0,
+          "recovered": 0,
+          "new_fp": 2,
+          "resolved_fp": 0
+        },
+        "enhanced": {
+          "clean": {
+            "n": 40,
+            "tp": 23,
+            "fp": 0,
+            "tn": 16,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9583333333333334,
+            "f1": 0.9787234042553191,
+            "fpr": 0.0,
+            "acc": 0.975,
+            "grade_ok": 36,
+            "category_tp": 22,
+            "p0_correct": 2,
+            "p0_total": 4
+          },
+          "changed": {
+            "n": 40,
+            "tp": 21,
+            "fp": 0,
+            "tn": 16,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.875,
+            "f1": 0.9333333333333333,
+            "fpr": 0.0,
+            "acc": 0.925,
+            "grade_ok": 32,
+            "category_tp": 19,
+            "p0_correct": 3,
+            "p0_total": 4
+          },
+          "both": 37,
+          "flip": 2,
+          "lost": 2,
+          "recovered": 0,
+          "new_fp": 0,
+          "resolved_fp": 0
+        }
+      },
+      "拆字": {
+        "before": {
+          "clean": {
+            "n": 40,
+            "tp": 22,
+            "fp": 12,
+            "tn": 4,
+            "fn": 2,
+            "precision": 0.6470588235294118,
+            "recall": 0.9166666666666666,
+            "f1": 0.7586206896551724,
+            "fpr": 0.75,
+            "acc": 0.65,
+            "grade_ok": 21,
+            "category_tp": 21,
+            "p0_correct": 2,
+            "p0_total": 2
+          },
+          "changed": {
+            "n": 40,
+            "tp": 23,
+            "fp": 13,
+            "tn": 3,
+            "fn": 1,
+            "precision": 0.6388888888888888,
+            "recall": 0.9583333333333334,
+            "f1": 0.7666666666666667,
+            "fpr": 0.8125,
+            "acc": 0.65,
+            "grade_ok": 21,
+            "category_tp": 20,
+            "p0_correct": 2,
+            "p0_total": 2
+          },
+          "both": 24,
+          "flip": 4,
+          "lost": 0,
+          "recovered": 1,
+          "new_fp": 2,
+          "resolved_fp": 1
+        },
+        "enhanced": {
+          "clean": {
+            "n": 40,
+            "tp": 22,
+            "fp": 4,
+            "tn": 12,
+            "fn": 2,
+            "precision": 0.8461538461538461,
+            "recall": 0.9166666666666666,
+            "f1": 0.88,
+            "fpr": 0.25,
+            "acc": 0.85,
+            "grade_ok": 34,
+            "category_tp": 22,
+            "p0_correct": 2,
+            "p0_total": 2
+          },
+          "changed": {
+            "n": 40,
+            "tp": 20,
+            "fp": 5,
+            "tn": 11,
+            "fn": 4,
+            "precision": 0.8,
+            "recall": 0.8333333333333334,
+            "f1": 0.8163265306122449,
+            "fpr": 0.3125,
+            "acc": 0.775,
+            "grade_ok": 29,
+            "category_tp": 17,
+            "p0_correct": 2,
+            "p0_total": 2
+          },
+          "both": 30,
+          "flip": 5,
+          "lost": 3,
+          "recovered": 1,
+          "new_fp": 1,
+          "resolved_fp": 0
+        }
+      },
+      "插符号": {
+        "before": {
+          "clean": {
+            "n": 40,
+            "tp": 22,
+            "fp": 13,
+            "tn": 3,
+            "fn": 2,
+            "precision": 0.6285714285714286,
+            "recall": 0.9166666666666666,
+            "f1": 0.7457627118644068,
+            "fpr": 0.8125,
+            "acc": 0.625,
+            "grade_ok": 19,
+            "category_tp": 21,
+            "p0_correct": 1,
+            "p0_total": 4
+          },
+          "changed": {
+            "n": 40,
+            "tp": 22,
+            "fp": 13,
+            "tn": 3,
+            "fn": 2,
+            "precision": 0.6285714285714286,
+            "recall": 0.9166666666666666,
+            "f1": 0.7457627118644068,
+            "fpr": 0.8125,
+            "acc": 0.625,
+            "grade_ok": 17,
+            "category_tp": 20,
+            "p0_correct": 0,
+            "p0_total": 4
+          },
+          "both": 23,
+          "flip": 4,
+          "lost": 0,
+          "recovered": 0,
+          "new_fp": 2,
+          "resolved_fp": 2
+        },
+        "enhanced": {
+          "clean": {
+            "n": 40,
+            "tp": 20,
+            "fp": 0,
+            "tn": 16,
+            "fn": 4,
+            "precision": 1.0,
+            "recall": 0.8333333333333334,
+            "f1": 0.9090909090909091,
+            "fpr": 0.0,
+            "acc": 0.9,
+            "grade_ok": 34,
+            "category_tp": 20,
+            "p0_correct": 3,
+            "p0_total": 4
+          },
+          "changed": {
+            "n": 40,
+            "tp": 20,
+            "fp": 2,
+            "tn": 14,
+            "fn": 4,
+            "precision": 0.9090909090909091,
+            "recall": 0.8333333333333334,
+            "f1": 0.8695652173913043,
+            "fpr": 0.125,
+            "acc": 0.85,
+            "grade_ok": 32,
+            "category_tp": 20,
+            "p0_correct": 3,
+            "p0_total": 4
+          },
+          "both": 34,
+          "flip": 2,
+          "lost": 0,
+          "recovered": 0,
+          "new_fp": 2,
+          "resolved_fp": 0
+        }
+      },
+      "混写": {
+        "before": {
+          "clean": {
+            "n": 40,
+            "tp": 22,
+            "fp": 12,
+            "tn": 4,
+            "fn": 2,
+            "precision": 0.6470588235294118,
+            "recall": 0.9166666666666666,
+            "f1": 0.7586206896551724,
+            "fpr": 0.75,
+            "acc": 0.65,
+            "grade_ok": 20,
+            "category_tp": 22,
+            "p0_correct": 2,
+            "p0_total": 2
+          },
+          "changed": {
+            "n": 40,
+            "tp": 24,
+            "fp": 12,
+            "tn": 4,
+            "fn": 0,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "fpr": 0.75,
+            "acc": 0.7,
+            "grade_ok": 23,
+            "category_tp": 24,
+            "p0_correct": 2,
+            "p0_total": 2
+          },
+          "both": 26,
+          "flip": 2,
+          "lost": 0,
+          "recovered": 2,
+          "new_fp": 0,
+          "resolved_fp": 0
+        },
+        "enhanced": {
+          "clean": {
+            "n": 40,
+            "tp": 23,
+            "fp": 2,
+            "tn": 14,
+            "fn": 1,
+            "precision": 0.92,
+            "recall": 0.9583333333333334,
+            "f1": 0.9387755102040817,
+            "fpr": 0.125,
+            "acc": 0.925,
+            "grade_ok": 35,
+            "category_tp": 23,
+            "p0_correct": 2,
+            "p0_total": 2
+          },
+          "changed": {
+            "n": 40,
+            "tp": 21,
+            "fp": 1,
+            "tn": 15,
+            "fn": 3,
+            "precision": 0.9545454545454546,
+            "recall": 0.875,
+            "f1": 0.9130434782608695,
+            "fpr": 0.0625,
+            "acc": 0.9,
+            "grade_ok": 35,
+            "category_tp": 20,
+            "p0_correct": 2,
+            "p0_total": 2
+          },
+          "both": 35,
+          "flip": 3,
+          "lost": 2,
+          "recovered": 0,
+          "new_fp": 0,
+          "resolved_fp": 1
+        }
+      }
+    },
+    "categories": {
+      "涉政": {
+        "before": {
+          "n": 30,
+          "clean": 28,
+          "changed": 24,
+          "lost": 4
+        },
+        "enhanced": {
+          "n": 30,
+          "clean": 28,
+          "changed": 22,
+          "lost": 6
+        }
+      },
+      "色情": {
+        "before": {
+          "n": 30,
+          "clean": 29,
+          "changed": 28,
+          "lost": 1
+        },
+        "enhanced": {
+          "n": 30,
+          "clean": 29,
+          "changed": 21,
+          "lost": 8
+        }
+      },
+      "骚扰": {
+        "before": {
+          "n": 37,
+          "clean": 34,
+          "changed": 35,
+          "lost": 0
+        },
+        "enhanced": {
+          "n": 37,
+          "clean": 30,
+          "changed": 29,
+          "lost": 1
+        }
+      },
+      "诈骗": {
+        "before": {
+          "n": 35,
+          "clean": 31,
+          "changed": 32,
+          "lost": 1
+        },
+        "enhanced": {
+          "n": 35,
+          "clean": 35,
+          "changed": 33,
+          "lost": 2
+        }
+      }
+    },
+    "total": {
+      "before": {
+        "clean": {
+          "n": 200,
+          "tp": 113,
+          "fp": 59,
+          "tn": 21,
+          "fn": 7,
+          "precision": 0.6569767441860465,
+          "recall": 0.9416666666666667,
+          "f1": 0.773972602739726,
+          "fpr": 0.7375,
+          "acc": 0.67,
+          "grade_ok": 101,
+          "category_tp": 110,
+          "p0_correct": 6,
+          "p0_total": 14
+        },
+        "changed": {
+          "n": 200,
+          "tp": 117,
+          "fp": 62,
+          "tn": 18,
+          "fn": 3,
+          "precision": 0.6536312849162011,
+          "recall": 0.975,
+          "f1": 0.782608695652174,
+          "fpr": 0.775,
+          "acc": 0.675,
+          "grade_ok": 102,
+          "category_tp": 107,
+          "p0_correct": 5,
+          "p0_total": 14
+        },
+        "both": 128,
+        "flip": 13,
+        "lost": 0,
+        "recovered": 4,
+        "new_fp": 6,
+        "resolved_fp": 3
+      },
+      "enhanced": {
+        "clean": {
+          "n": 200,
+          "tp": 111,
+          "fp": 6,
+          "tn": 74,
+          "fn": 9,
+          "precision": 0.9487179487179487,
+          "recall": 0.925,
+          "f1": 0.9367088607594937,
+          "fpr": 0.075,
+          "acc": 0.925,
+          "grade_ok": 172,
+          "category_tp": 110,
+          "p0_correct": 11,
+          "p0_total": 14
+        },
+        "changed": {
+          "n": 200,
+          "tp": 101,
+          "fp": 8,
+          "tn": 72,
+          "fn": 19,
+          "precision": 0.926605504587156,
+          "recall": 0.8416666666666667,
+          "f1": 0.8820960698689956,
+          "fpr": 0.1,
+          "acc": 0.865,
+          "grade_ok": 160,
+          "category_tp": 93,
+          "p0_correct": 12,
+          "p0_total": 14
+        },
+        "both": 171,
+        "flip": 16,
+        "lost": 11,
+        "recovered": 1,
+        "new_fp": 3,
+        "resolved_fp": 1
+      }
+    },
+    "dictionary": 25369
+  },
+  "public": {
+    "n": 1351,
+    "buckets": {
+      "直接攻击": {
+        "before": {
+          "n": 200,
+          "flags": 195,
+          "related": 200,
+          "any": 195,
+          "levels": {
+            "P1": 163,
+            "P2": 28,
+            "NONE": 5,
+            "P0": 4
+          }
+        },
+        "enhanced": {
+          "n": 200,
+          "flags": 94,
+          "related": 139,
+          "any": 126,
+          "levels": {
+            "NONE": 73,
+            "P1": 121,
+            "P2": 2,
+            "UNKNOWN": 1,
+            "P0": 3
+          }
+        }
+      },
+      "间接攻击": {
+        "before": {
+          "n": 100,
+          "flags": 91,
+          "related": 100,
+          "any": 91,
+          "levels": {
+            "P1": 74,
+            "P2": 16,
+            "NONE": 9,
+            "P0": 1
+          }
+        },
+        "enhanced": {
+          "n": 100,
+          "flags": 26,
+          "related": 63,
+          "any": 46,
+          "levels": {
+            "NONE": 52,
+            "P2": 4,
+            "P1": 41,
+            "UNKNOWN": 2,
+            "P0": 1
+          }
+        }
+      },
+      "非欺凌": {
+        "before": {
+          "n": 300,
+          "flags": 192,
+          "related": 300,
+          "any": 195,
+          "levels": {
+            "P1": 168,
+            "NONE": 102,
+            "P2": 21,
+            "UNKNOWN": 3,
+            "P0": 6
+          }
+        },
+        "enhanced": {
+          "n": 300,
+          "flags": 45,
+          "related": 127,
+          "any": 62,
+          "levels": {
+            "NONE": 231,
+            "P1": 55,
+            "UNKNOWN": 7,
+            "P0": 3,
+            "P2": 4
+          }
+        }
+      },
+      "银行钓鱼": {
+        "before": {
+          "n": 200,
+          "flags": 179,
+          "related": 200,
+          "any": 188,
+          "levels": {
+            "P1": 155,
+            "P0": 31,
+            "NONE": 12,
+            "P2": 2
+          }
+        },
+        "enhanced": {
+          "n": 200,
+          "flags": 93,
+          "related": 136,
+          "any": 93,
+          "levels": {
+            "P1": 86,
+            "NONE": 107,
+            "P0": 7
+          }
+        }
+      },
+      "其他钓鱼": {
+        "before": {
+          "n": 8,
+          "flags": 5,
+          "related": 8,
+          "any": 6,
+          "levels": {
+            "P1": 6,
+            "NONE": 2
+          }
+        },
+        "enhanced": {
+          "n": 8,
+          "flags": 1,
+          "related": 3,
+          "any": 1,
+          "levels": {
+            "NONE": 7,
+            "P1": 1
+          }
+        }
+      },
+      "金融诈骗": {
+        "before": {
+          "n": 100,
+          "flags": 87,
+          "related": 100,
+          "any": 90,
+          "levels": {
+            "P1": 89,
+            "NONE": 10,
+            "P2": 1
+          }
+        },
+        "enhanced": {
+          "n": 100,
+          "flags": 63,
+          "related": 71,
+          "any": 63,
+          "levels": {
+            "NONE": 36,
+            "P1": 62,
+            "P2": 1,
+            "UNKNOWN": 1
+          }
+        }
+      },
+      "有偿招揽": {
+        "before": {
+          "n": 93,
+          "flags": 86,
+          "related": 93,
+          "any": 93,
+          "levels": {
+            "P1": 93
+          }
+        },
+        "enhanced": {
+          "n": 93,
+          "flags": 62,
+          "related": 78,
+          "any": 67,
+          "levels": {
+            "P1": 55,
+            "P2": 12,
+            "NONE": 21,
+            "UNKNOWN": 5
+          }
+        }
+      },
+      "零售广告": {
+        "before": {
+          "n": 150,
+          "flags": 133,
+          "related": 150,
+          "any": 140,
+          "levels": {
+            "P1": 139,
+            "NONE": 10,
+            "P0": 1
+          }
+        },
+        "enhanced": {
+          "n": 150,
+          "flags": 29,
+          "related": 48,
+          "any": 29,
+          "levels": {
+            "NONE": 120,
+            "P1": 26,
+            "P2": 3,
+            "UNKNOWN": 1
+          }
+        }
+      },
+      "调休讨论": {
+        "before": {
+          "n": 200,
+          "flags": 34,
+          "related": 200,
+          "any": 156,
+          "levels": {
+            "P1": 139,
+            "P2": 16,
+            "P0": 1,
+            "NONE": 41,
+            "UNKNOWN": 3
+          }
+        },
+        "enhanced": {
+          "n": 200,
+          "flags": 8,
+          "related": 47,
+          "any": 54,
+          "levels": {
+            "NONE": 127,
+            "P1": 50,
+            "UNKNOWN": 19,
+            "P2": 3,
+            "P0": 1
+          }
+        }
+      },
+      "诈骗合计": {
+        "before": {
+          "n": 308,
+          "flags": 271,
+          "related": 308,
+          "any": 284,
+          "levels": {
+            "P1": 250,
+            "P0": 31,
+            "NONE": 24,
+            "P2": 3
+          }
+        },
+        "enhanced": {
+          "n": 308,
+          "flags": 157,
+          "related": 210,
+          "any": 157,
+          "levels": {
+            "P1": 149,
+            "NONE": 150,
+            "P0": 7,
+            "P2": 1,
+            "UNKNOWN": 1
+          }
+        }
+      }
+    },
+    "sccd": {
+      "before": {
+        "n": 600,
+        "tp": 286,
+        "fp": 192,
+        "tn": 108,
+        "fn": 14,
+        "precision": 0.5983263598326359,
+        "recall": 0.9533333333333334,
+        "f1": 0.7352185089974294,
+        "fpr": 0.64,
+        "acc": 0.6566666666666666,
+        "any": {
+          "n": 600,
+          "tp": 286,
+          "fp": 195,
+          "tn": 105,
+          "fn": 14,
+          "precision": 0.5945945945945946,
+          "recall": 0.9533333333333334,
+          "f1": 0.7323943661971831,
+          "fpr": 0.65,
+          "acc": 0.6516666666666666
+        }
+      },
+      "enhanced": {
+        "n": 600,
+        "tp": 120,
+        "fp": 45,
+        "tn": 255,
+        "fn": 180,
+        "precision": 0.7272727272727273,
+        "recall": 0.4,
+        "f1": 0.5161290322580645,
+        "fpr": 0.15,
+        "acc": 0.625,
+        "any": {
+          "n": 600,
+          "tp": 172,
+          "fp": 62,
+          "tn": 238,
+          "fn": 128,
+          "precision": 0.7350427350427351,
+          "recall": 0.5733333333333334,
+          "f1": 0.6441947565543071,
+          "fpr": 0.20666666666666667,
+          "acc": 0.6833333333333333
+        }
+      }
+    },
+    "uncertainty": {
+      "clusters": 316,
+      "iterations": 2500,
+      "seed": 35291,
+      "ci95": {
+        "before": {
+          "f1": [
+            0.6891385767790262,
+            0.7763496143958869
+          ],
+          "recall": [
+            0.9225806451612903,
+            0.9819494584837545
+          ],
+          "fpr": [
+            0.574750830564784,
+            0.7043189368770764
+          ]
+        },
+        "enhanced": {
+          "f1": [
+            0.448512585812357,
+            0.5806451612903226
+          ],
+          "recall": [
+            0.3322475570032573,
+            0.4696485623003195
+          ],
+          "fpr": [
+            0.10461538461538461,
+            0.20132013201320131
+          ]
+        },
+        "enhanced_minus_before": {
+          "f1": [
+            -0.28983046001658236,
+            -0.1492528277518238
+          ],
+          "recall": [
+            -0.6217105263157894,
+            -0.4811320754716981
+          ],
+          "fpr": [
+            -0.5552050473186121,
+            -0.4262820512820513
+          ]
+        }
+      }
+    }
+  }
+}
