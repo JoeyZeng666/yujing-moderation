@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.csv -text
+*.npz binary
+*.sqlite3 binary
+*.json -text
+*.lock -text
+*.out -text
+data/source/notices/* -text
+script/kev/vendor/* -text

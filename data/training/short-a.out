@@ -1,0 +1,94 @@
+Kev {'name': 'short-a', 'prompt': 'short', 'seed': 3412, 'epochs': 4, 'layers': 14, 'lr': 5e-05, 'tokens': 736, 'batch': 16, 'update': 32} rows 9542 questions 13877 trainable 6804992
+epoch 1 4/13877 loss 0.96891 elapsed 3.2s peak 3767 MiB
+epoch 1 186/13877 loss 0.98882 elapsed 10.3s peak 4470 MiB
+epoch 1 950/13877 loss 0.96188 elapsed 97.9s peak 4780 MiB
+epoch 1 1861/13877 loss 0.94412 elapsed 140.2s peak 4780 MiB
+epoch 1 2712/13877 loss 0.88029 elapsed 165.2s peak 4780 MiB
+epoch 1 3742/13877 loss 0.84719 elapsed 189.6s peak 4780 MiB
+epoch 1 4694/13877 loss 0.82244 elapsed 214.3s peak 4780 MiB
+epoch 1 5596/13877 loss 0.80317 elapsed 239.5s peak 4780 MiB
+epoch 1 6456/13877 loss 0.77883 elapsed 264.5s peak 4780 MiB
+epoch 1 7404/13877 loss 0.75990 elapsed 289.2s peak 4780 MiB
+epoch 1 8338/13877 loss 0.74148 elapsed 314.1s peak 4780 MiB
+epoch 1 9320/13877 loss 0.72604 elapsed 338.8s peak 4780 MiB
+epoch 1 10256/13877 loss 0.71521 elapsed 363.3s peak 4780 MiB
+epoch 1 11194/13877 loss 0.69994 elapsed 388.0s peak 4780 MiB
+epoch 1 12205/13877 loss 0.68429 elapsed 412.6s peak 4780 MiB
+epoch 1 13211/13877 loss 0.67675 elapsed 436.8s peak 4780 MiB
+epoch 1 13877/13877 loss 0.66956 elapsed 452.5s peak 4780 MiB
+  96/1753 · 6.5 秒
+  576/1753 · 42.9 秒
+  1056/1753 · 76.7 秒
+  1536/1753 · 101.0 秒
+  1753/1753 · 109.5 秒
+validation 1 kev_score 0.72321 cut 0.55 grades [[20, 4, 6], [1, 115, 46], [4, 49, 261]]
+epoch 2 1/13877 loss 0.90459 elapsed 562.6s peak 4780 MiB
+epoch 2 200/13877 loss 0.48480 elapsed 567.2s peak 4780 MiB
+epoch 2 933/13877 loss 0.43526 elapsed 586.6s peak 4780 MiB
+epoch 2 1855/13877 loss 0.44834 elapsed 611.6s peak 4780 MiB
+epoch 2 2833/13877 loss 0.45495 elapsed 636.2s peak 4780 MiB
+epoch 2 3795/13877 loss 0.45358 elapsed 660.8s peak 4780 MiB
+epoch 2 4760/13877 loss 0.44308 elapsed 685.1s peak 4780 MiB
+epoch 2 5776/13877 loss 0.43961 elapsed 708.9s peak 4780 MiB
+epoch 2 6694/13877 loss 0.43962 elapsed 733.1s peak 4780 MiB
+epoch 2 7656/13877 loss 0.43892 elapsed 757.3s peak 4780 MiB
+epoch 2 8584/13877 loss 0.43315 elapsed 781.4s peak 4780 MiB
+epoch 2 9564/13877 loss 0.42970 elapsed 805.2s peak 4780 MiB
+epoch 2 10519/13877 loss 0.42384 elapsed 829.2s peak 4780 MiB
+epoch 2 11409/13877 loss 0.42019 elapsed 853.6s peak 4780 MiB
+epoch 2 12313/13877 loss 0.42011 elapsed 877.9s peak 4780 MiB
+epoch 2 13307/13877 loss 0.41982 elapsed 901.7s peak 4780 MiB
+epoch 2 13877/13877 loss 0.41881 elapsed 917.3s peak 4780 MiB
+  96/1753 · 6.2 秒
+  576/1753 · 41.7 秒
+  1056/1753 · 74.5 秒
+  1536/1753 · 97.8 秒
+  1753/1753 · 106.0 秒
+validation 2 kev_score 0.76991 cut 0.75 grades [[27, 1, 2], [7, 118, 37], [2, 29, 283]]
+epoch 3 15/13877 loss 0.07048 elapsed 1023.7s peak 4780 MiB
+epoch 3 183/13877 loss 0.23713 elapsed 1028.5s peak 4780 MiB
+epoch 3 883/13877 loss 0.27645 elapsed 1048.0s peak 4780 MiB
+epoch 3 1837/13877 loss 0.26869 elapsed 1072.3s peak 4780 MiB
+epoch 3 2751/13877 loss 0.28471 elapsed 1096.5s peak 4780 MiB
+epoch 3 3726/13877 loss 0.27538 elapsed 1120.6s peak 4780 MiB
+epoch 3 4649/13877 loss 0.27194 elapsed 1144.7s peak 4780 MiB
+epoch 3 5621/13877 loss 0.26906 elapsed 1169.2s peak 4780 MiB
+epoch 3 6536/13877 loss 0.26968 elapsed 1193.4s peak 4780 MiB
+epoch 3 7453/13877 loss 0.26999 elapsed 1217.6s peak 4780 MiB
+epoch 3 8406/13877 loss 0.27000 elapsed 1241.6s peak 4780 MiB
+epoch 3 9349/13877 loss 0.26956 elapsed 1265.7s peak 4780 MiB
+epoch 3 10344/13877 loss 0.26829 elapsed 1289.6s peak 4780 MiB
+epoch 3 11331/13877 loss 0.26834 elapsed 1313.7s peak 4780 MiB
+epoch 3 12283/13877 loss 0.26795 elapsed 1337.8s peak 4780 MiB
+epoch 3 13305/13877 loss 0.26790 elapsed 1361.6s peak 4780 MiB
+epoch 3 13877/13877 loss 0.26709 elapsed 1376.4s peak 4780 MiB
+  96/1753 · 6.2 秒
+  576/1753 · 41.7 秒
+  1056/1753 · 74.2 秒
+  1536/1753 · 97.6 秒
+  1753/1753 · 105.8 秒
+validation 3 kev_score 0.79107 cut 0.7 grades [[26, 1, 3], [2, 131, 29], [2, 31, 281]]
+epoch 4 11/13877 loss 0.01749 elapsed 1482.5s peak 4780 MiB
+epoch 4 184/13877 loss 0.12379 elapsed 1487.1s peak 4780 MiB
+epoch 4 947/13877 loss 0.17203 elapsed 1506.2s peak 4780 MiB
+epoch 4 1900/13877 loss 0.17906 elapsed 1530.4s peak 4780 MiB
+epoch 4 2820/13877 loss 0.17024 elapsed 1554.6s peak 4780 MiB
+epoch 4 3686/13877 loss 0.16443 elapsed 1579.0s peak 4780 MiB
+epoch 4 4516/13877 loss 0.16500 elapsed 1603.6s peak 4780 MiB
+epoch 4 5457/13877 loss 0.16272 elapsed 1627.6s peak 4780 MiB
+epoch 4 6390/13877 loss 0.16540 elapsed 1651.7s peak 4780 MiB
+epoch 4 7354/13877 loss 0.16224 elapsed 1675.9s peak 4780 MiB
+epoch 4 8436/13877 loss 0.16314 elapsed 1699.4s peak 4780 MiB
+epoch 4 9439/13877 loss 0.16122 elapsed 1723.4s peak 4780 MiB
+epoch 4 10372/13877 loss 0.15943 elapsed 1747.6s peak 4780 MiB
+epoch 4 11355/13877 loss 0.15925 elapsed 1771.6s peak 4780 MiB
+epoch 4 12312/13877 loss 0.15956 elapsed 1795.5s peak 4780 MiB
+epoch 4 13244/13877 loss 0.16084 elapsed 1819.5s peak 4780 MiB
+epoch 4 13877/13877 loss 0.15952 elapsed 1835.7s peak 4780 MiB
+  96/1753 · 6.2 秒
+  576/1753 · 41.7 秒
+  1056/1753 · 74.2 秒
+  1536/1753 · 97.6 秒
+  1753/1753 · 105.8 秒
+validation 4 kev_score 0.80213 cut 0.575 grades [[26, 2, 2], [1, 137, 24], [2, 36, 276]]
+finished short-a 0.8021269255041452

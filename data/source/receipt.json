@@ -1,0 +1,18 @@
+{
+  "model_lock": "8b712e633176e88c1e2c0f0393c1dea6c1b433901dba24d74b340b2212288f2e",
+  "results": {
+    "before-fresh.npz": "65e25ead87ad10403e86e1f99e0ea968ad2b31c5a49e8f4761dc5babd8a7d122",
+    "after-fresh.npz": "a8b33d62f7a28148e99b8627f8a56116c2d533097e8e8dbef8f8ffa71ed4144a",
+    "before-holdout.npz": "c16b523f4d92869364d0d71c9b8b30f3a25a8b80e7ed52f187cec93b151900a0",
+    "after-holdout.npz": "3efcdd4cf2baedb6fcee1d0384be3d8c756dc959d0c42df3aa27ebedf0228085",
+    "before-special.npz": "3fcc8cd98c4338cbc362f03ccfe4283745e7b4dcbbfb5e07b8404141f8de3a69",
+    "after-special.npz": "7349f760eb96c2bc93ff52eab2a888eb092bfb6b92827e29a5370db222df2039",
+    "before-test.npz": "072a0312e7da803f6caec2780ec7707b4f04c391b180afc3e0b1c36dee9a61c5",
+    "after-test.npz": "6ee5c36382d68c1a16777d6b18e1fd68f17ca4cc869b222b4e2aa5957c984813",
+    "before-real.npz": "dadf81e3166e19ee6040755ab9470bda9bdca6782a73af6149d008da1bb607b5",
+    "after-real.npz": "aefdd5ae0c3812b86bc69175a9f037307e4800328ed982ca637d46908703ed9d",
+    "before-variants.npz": "f9dbf4b82866feed15a76117c69869602341ef134a4bfb4c2d07a9b6db642ce0",
+    "after-variants.npz": "12ff6199d82721cae70fdfa247bb5a93bca243ea91121ebfe2bb9a230bbeab62"
+  },
+  "seconds": 736.23
+}

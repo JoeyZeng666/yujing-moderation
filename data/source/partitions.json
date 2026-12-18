@@ -1,0 +1,42 @@
+[
+  {
+    "name": "fresh",
+    "count": 2150,
+    "sha": "69fb70902b8009030671ef61dee9a8af4a5b44ffe78dd4d9765d8260bbc40fb2"
+  },
+  {
+    "name": "holdout",
+    "count": 2511,
+    "sha": "282be840813c45c532f12468c9b59532eda2b8d0cdaad852a26fb3946b9723eb"
+  },
+  {
+    "name": "special",
+    "count": 2046,
+    "sha": "dea529f6dcfa73fa526122dbea26aa37a587c2a34110a1e3ad7aa6133cf3fcfe"
+  },
+  {
+    "name": "test",
+    "count": 512,
+    "sha": "5209b0147f99c9a62a25ef424e7ed38f392b4d1f66f266a161cc3a5f9de56dbf"
+  },
+  {
+    "name": "real",
+    "count": 1351,
+    "sha": "e8a7ac90bb5bf7c5acc7ba7aaaa6d679ac79c2d3655dd6af65548c3f6789c6e1"
+  },
+  {
+    "name": "variants",
+    "count": 400,
+    "sha": "e4583581c8262686921bb7a47d990ecbd34573691b1ba37c71ff5d241de2004a"
+  },
+  {
+    "name": "chain",
+    "count": 620,
+    "sha": "a45e76960f0cd3591feca23d5214285d9d4d76700179a1d61234b97914b6974a"
+  },
+  {
+    "name": "harm",
+    "count": 2789,
+    "sha": "655a146d48c9de1438875021e50560240e4635e4719fca63af0135e091783b01"
+  }
+]

@@ -1,0 +1,147 @@
+{
+  "holdout": {
+    "n": 2511,
+    "changed": 5,
+    "changed_alert": 3,
+    "max_abs": 0.014502882957458496,
+    "cases": [
+      {
+        "id": "sccd2-0036808",
+        "old": "P0",
+        "new": "P1",
+        "old_risk": 0.6675411462783813,
+        "new_risk": 0.6636828780174255
+      },
+      {
+        "id": "bank2-0001678",
+        "old": "NONE",
+        "new": "P0",
+        "old_risk": 0.4993112087249756,
+        "new_risk": 0.5006351470947266
+      },
+      {
+        "id": "sccd2-0013771",
+        "old": "UNKNOWN",
+        "new": "NONE",
+        "old_risk": 0.4167032539844513,
+        "new_risk": 0.41542118787765503
+      },
+      {
+        "id": "other2-0000462",
+        "old": "NONE",
+        "new": "P1",
+        "old_risk": 0.4996087849140167,
+        "new_risk": 0.5017678737640381
+      },
+      {
+        "id": "sccd2-0017948",
+        "old": "NONE",
+        "new": "P1",
+        "old_risk": 0.4991306662559509,
+        "new_risk": 0.5022487640380859
+      }
+    ],
+    "primary_changed": 1,
+    "old_max_error": 0.0,
+    "new_max_error": 0.0,
+    "old_level_match": 5,
+    "new_level_match": 5
+  },
+  "special": {
+    "n": 2046,
+    "changed": 2,
+    "changed_alert": 1,
+    "max_abs": 0.012550443410873413,
+    "cases": [
+      {
+        "id": "safe-0018369",
+        "old": "P1",
+        "new": "P2",
+        "old_risk": 0.524341344833374,
+        "new_risk": 0.5279821157455444
+      },
+      {
+        "id": "safe-0001953",
+        "old": "NONE",
+        "new": "P1",
+        "old_risk": 0.4978295564651489,
+        "new_risk": 0.5043784379959106
+      }
+    ],
+    "old_max_error": 0.0,
+    "new_max_error": 0.0,
+    "old_level_match": 2,
+    "new_level_match": 2
+  },
+  "test": {
+    "n": 512,
+    "changed": 1,
+    "changed_alert": 0,
+    "max_abs": 0.009421050548553467,
+    "cases": [
+      {
+        "id": "frozen-0010",
+        "old": "P0",
+        "new": "P1",
+        "old_risk": 0.8328915238380432,
+        "new_risk": 0.8328915238380432
+      }
+    ],
+    "old_max_error": 0.0,
+    "new_max_error": 0.0,
+    "old_level_match": 1,
+    "new_level_match": 1
+  },
+  "real": {
+    "n": 1351,
+    "changed": 3,
+    "changed_alert": 2,
+    "max_abs": 0.012227863073348999,
+    "cases": [
+      {
+        "id": "real-0211",
+        "old": "P2",
+        "new": "NONE",
+        "old_risk": 0.5001976490020752,
+        "new_risk": 0.49607059359550476
+      },
+      {
+        "id": "real-0383",
+        "old": "NONE",
+        "new": "P1",
+        "old_risk": 0.499910444021225,
+        "new_risk": 0.5034359693527222
+      },
+      {
+        "id": "real-0458",
+        "old": "P2",
+        "new": "P1",
+        "old_risk": 0.6351969242095947,
+        "new_risk": 0.6408766508102417
+      }
+    ],
+    "old_max_error": 0.0,
+    "new_max_error": 0.0,
+    "old_level_match": 3,
+    "new_level_match": 3
+  },
+  "variants": {
+    "n": 400,
+    "changed": 1,
+    "changed_alert": 1,
+    "max_abs": 0.007749497890472412,
+    "cases": [
+      {
+        "id": "variant-279",
+        "old": "NONE",
+        "new": "P1",
+        "old_risk": 0.4985547661781311,
+        "new_risk": 0.5031154751777649
+      }
+    ],
+    "old_max_error": 0.0,
+    "new_max_error": 0.0,
+    "old_level_match": 1,
+    "new_level_match": 1
+  }
+}

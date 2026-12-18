@@ -1,0 +1,9 @@
+{
+  "base": "Qwen/Qwen3.5-0.8B-Base",
+  "adapter": "jaredpalmer/kev-0.8b",
+  "prompt": "short",
+  "threshold": 0.575,
+  "epoch": 4,
+  "sources": "be9769343d9241cb3a35ebe10fe9eb45a271c846b914dc184401d21d218c5f63",
+  "sha256": "a5d98c8e13198ac3808f517b333a5b1de0512e4013839243e62f7138a2fac78d"
+}

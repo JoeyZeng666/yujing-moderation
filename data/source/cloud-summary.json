@@ -1,0 +1,31 @@
+{
+  "used": 9023,
+  "prior": 2,
+  "total": 9025,
+  "successful": 9023,
+  "reused": 50,
+  "coverage": {
+    "nextdev": 1239,
+    "dev": 514,
+    "holdout": 2511,
+    "special": 2046,
+    "test": 512,
+    "real": 1351,
+    "variants": 400,
+    "webcheck": 500
+  },
+  "requests": {
+    "nextdev": 1239,
+    "dev": 514,
+    "holdout": 2511,
+    "special": 2046,
+    "webcheck": 450,
+    "test": 512,
+    "real": 1351,
+    "variants": 400
+  },
+  "p50_ms": 172.0,
+  "p95_ms": 250.0,
+  "protocol": "de0f6d389756ac9df30374085441140286bbca64da5b7cc2c851d3f06337a816",
+  "addendum": "952bdeb727619219a2bd6a181f9ffa9b5e342ef2facf6b7a6285797e22d3c153"
+}

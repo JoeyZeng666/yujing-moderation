@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f5f7fb" />
+    <link rel="icon" href="/brand.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <title>语境 · 社交内容审核</title>
+  </head>
+  <body>
+    <header class="mast">
+      <div class="wrap mast-content">
+        <a class="brand" href="#results" aria-label="语境首页"
+          ><img src="/brand.svg" alt="" width="36" height="36" />语境</a
+        >
+        <nav aria-label="应用页面">
+          <a href="#results" data-tab="results"><i data-icon="chart"></i>测试结果</a>
+          <a href="#quick" data-tab="quick"><i data-icon="spark"></i>快速测试</a>
+          <a href="#data" data-tab="data"><i data-icon="database"></i>数据集</a>
+        </nav>
+        <span class="device" id="status"><b></b><span>本机服务</span></span>
+      </div>
+    </header>
+    <main class="wrap">
+      <div id="notice" class="problem" role="alert" hidden></div>
+      <div class="pagehead">
+        <div>
+          <h1 id="title">训练前后对比</h1>
+          <p id="subtitle">正在读取本机结果…</p>
+        </div>
+        <div class="policy">
+          <div class="toggle" id="policy" role="group" aria-label="判断阈值">
+            <button type="button" data-policy="dev" aria-pressed="true">验证集阈值</button>
+            <button type="button" data-policy="fixed" aria-pressed="false">固定 0.50</button>
+          </div>
+          <small id="thresholds"></small>
+        </div>
+      </div>
+      <section id="results" aria-label="测试结果"></section>
+      <section id="quick" aria-label="快速测试" hidden>
+        <div class="tester">
+          <article class="panel editor">
+            <div class="row">
+              <h2>输入聊天内容</h2>
+              <button class="link" id="clear-text">清空</button>
+            </div>
+            <p class="caption">单句可直接输入。多轮对话请每人一行，保留发言者。</p>
+            <textarea
+              id="message"
+              spellcheck="false"
+              aria-label="聊天内容"
+              rows="9"
+              maxlength="1500"
+              placeholder="甲：我可以叫你小太阳吗？&#10;乙：我不喜欢，别再这么叫我了。&#10;甲：早安，小太阳。"
+            ></textarea>
+            <div class="row quiet"><span>最多 14 条消息</span><span id="length"></span></div>
+            <h3>试试不同语境</h3>
+            <div class="examples" id="examples"></div>
+            <div id="quick-error" class="problem" role="alert" hidden></div>
+            <div class="row runline">
+              <small>Ctrl + Enter</small
+              ><button class="primary" id="run"><i data-icon="play"></i>开始判断</button>
+            </div>
+          </article>
+          <article class="panel output" id="judgement" aria-live="polite"></article>
+        </div>
+        <aside class="hint">
+          <i data-icon="info"></i>
+          <div>
+            模型结合上文判断最近一位发言者的行为。相关话题可以没有风险。风险分是 P0、P1、P2
+            三项分数之和，不能当作判对的概率。页面只显示判断，不执行拦截。
+          </div>
+        </aside>
+      </section>
+      <section id="data" aria-label="数据集" hidden>
+        <article class="panel filters">
+          <div class="row splitline">
+            <div class="splits" id="splits" role="group" aria-label="数据分区"></div>
+            <label class="switch"><input id="blind" type="checkbox" />隐藏标注和判断</label>
+          </div>
+          <p id="sheet-note" class="caption"></p>
+          <div class="filterline">
+            <label class="search"
+              ><i data-icon="search"></i
+              ><input
+                type="search"
+                id="query"
+                aria-label="搜索聊天内容或编号"
+                placeholder="搜索内容或编号"
+                maxlength="120"
+            /></label>
+            <select id="source" aria-label="来源"></select>
+            <select id="scope" aria-label="用途"></select>
+            <select id="truth" aria-label="参考标注"></select>
+            <select id="category" aria-label="标注类别">
+              <option value="">全部类别</option>
+              <option>涉政</option>
+              <option>色情</option>
+              <option>骚扰</option>
+              <option>诈骗</option>
+            </select>
+            <select id="result" aria-label="训练后核对">
+              <option value="">全部判断</option>
+              <option>正确</option>
+              <option>误报</option>
+              <option>漏报</option>
+              <option>错级</option>
+              <option>改对</option>
+              <option>改错</option>
+              <option>未计分</option>
+            </select>
+            <button class="link" id="reset">重置</button>
+          </div>
+          <div id="group-filter" hidden></div>
+        </article>
+        <div class="browser">
+          <article class="panel listing">
+            <div class="row listing-title">
+              <h2 id="total" aria-live="polite">样本</h2>
+              <button id="shuffle" class="link">随机一页</button>
+              <select id="size" aria-label="每页数量">
+                <option value="5">5 条 / 页</option>
+                <option value="10" selected>10 条 / 页</option>
+                <option value="20">20 条 / 页</option>
+              </select>
+            </div>
+            <div id="records"></div>
+            <div class="pager" id="pager">
+              <button class="square" id="prev" aria-label="上一页"><i data-icon="left"></i></button>
+              <label
+                ><input type="number" id="page" min="1" aria-label="跳到页码" />
+                <span id="pages"></span
+              ></label>
+              <button class="square" id="next" aria-label="下一页">
+                <i data-icon="right"></i>
+              </button>
+            </div>
+          </article>
+          <article class="panel detail" id="detail" aria-label="样本详情"></article>
+        </div>
+      </section>
+      <footer><span>语境 · Kev 0.8B</span><span>本地推理 · 输入内容不保存</span></footer>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
